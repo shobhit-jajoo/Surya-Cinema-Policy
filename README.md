@@ -85,7 +85,7 @@ You have the right to:
 - Stop using the app at any time
 
 To request data removal, contact us at the email below.
-
+email: sseratangarh@gmail.com
 ---
 
 ## 9. Changes to This Policy
@@ -102,7 +102,7 @@ If you have any questions or concerns about this Privacy Policy, contact us:
 **Surya Cinema**  
 📍 Ratangarh, Rajasthan  
 📞 Phone: 9057373006  
-email: sseratangarh@gmail.com
+
 
 ---
 
